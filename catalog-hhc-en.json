@@ -1,8 +1,8 @@
 {
-  "locale" : "en",
+  "name" : "Home & Church",
+  "date" : "2026-08-20T13:21:56Z",
   "type" : 3,
-  "version" : 13,
-  "versionDescription" : "2027. 2024 Edition",
-  "date" : "2026-06-28T17:45:32Z",
-  "name" : "Home & Church"
+  "locale" : "en",
+  "version" : 14,
+  "versionDescription" : "2027. 2024 Edition"
 }
